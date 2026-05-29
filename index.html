@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Developer Policy Hub - MemoryGraph</title>
+  <meta name="description" content="Privacy Policy, Terms of Service, and Support for MemoryGraph and other applications by tamhonvotri.">
+  
+  <!-- Font and Icons -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="index.css">
+</head>
+<body class="theme-dark lang-en">
+  <!-- Dynamic Background Glows -->
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+
+  <div class="app-container">
+    <!-- Top Header -->
+    <header class="app-header">
+      <div class="header-brand">
+        <div class="brand-logo">
+          <svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="32" height="32" rx="8" fill="url(#logo-grad)"/>
+            <path d="M9 16C9 12.134 12.134 9 16 9C19.866 9 23 12.134 23 16C23 19.866 19.866 23 16 23" stroke="white" stroke-width="2.5" stroke-linecap="round"/>
+            <circle cx="16" cy="16" r="3" fill="white"/>
+            <path d="M16 9V5" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <path d="M23 16H27" stroke="white" stroke-width="2" stroke-linecap="round"/>
+            <defs>
+              <linearGradient id="logo-grad" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse">
+                <stop stop-color="#8B5CF6"/>
+                <stop offset="1" stop-color="#3B82F6"/>
+              </linearGradient>
+            </defs>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">tamhonvotri</span>
+          <span class="brand-tag">App Suite</span>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <!-- App Selector -->
+        <div class="app-selector-wrapper">
+          <select id="app-selector" class="app-selector">
+            <option value="memorygraph">MemoryGraph (macOS / iOS)</option>
+          </select>
+        </div>
+
+        <!-- Language Selector -->
+        <div class="toggle-group language-toggle">
+          <button class="toggle-btn active" data-lang="en">EN</button>
+          <button class="toggle-btn" data-lang="vi">VI</button>
+        </div>
+
+        <!-- Theme Toggle -->
+        <button id="theme-toggle-btn" class="theme-toggle-btn" aria-label="Toggle dark mode">
+          <svg class="sun-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="moon-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- Main Layout -->
+    <div class="main-layout">
+      <!-- Navigation Sidebar -->
+      <aside class="sidebar-nav">
+        <nav class="nav-menu">
+          <button class="nav-item active" data-target="privacy-tab">
+            <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="18" height="11" x="3" y="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            <span class="lang-en">Privacy Policy</span>
+            <span class="lang-vi">Chính sách Bảo mật</span>
+          </button>
+          <button class="nav-item" data-target="terms-tab">
+            <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><polyline points="14 2 14 8 20 8"/></svg>
+            <span class="lang-en">Terms & Conditions</span>
+            <span class="lang-vi">Điều khoản Sử dụng</span>
+          </button>
+          <button class="nav-item" data-target="support-tab">
+            <svg class="nav-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 9a2 2 0 0 1-2 2H6l-4 4V4c0-1.1.9-2 2-2h12a2 2 0 0 1 2 2v5Z"/><path d="M18 9h2a2 2 0 0 1 2 2v11l-4-4h-6a2 2 0 0 1-2-2v-1"/></svg>
+            <span class="lang-en">App Support</span>
+            <span class="lang-vi">Hỗ trợ Ứng dụng</span>
+          </button>
+        </nav>
+      </aside>
+
+      <!-- Content Container -->
+      <main class="content-container">
+        <!-- PRIVACY POLICY TAB -->
+        <article id="privacy-tab" class="tab-content active">
+          <!-- English Content -->
+          <div class="lang-en-content">
+            <h1>Privacy Policy</h1>
+            <p class="last-updated">Last Updated: May 2026</p>
+            
+            <section class="policy-section">
+              <h2>1. Introduction</h2>
+              <p>Welcome to <strong>MemoryGraph</strong>, a macOS and iOS application developed by <strong>tamhonvotri</strong>. We respect your privacy and are committed to protecting any information related to you. This Privacy Policy describes how we handle information in connection with your use of our application.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>2. Information Collection and Use</h2>
+              <p><strong>MemoryGraph is built with privacy in mind. We do not collect, store, upload, or share any personal information.</strong></p>
+              <ul>
+                <li><strong>Personal Data:</strong> We do not require you to register an account or provide any personal details (such as name, email address, phone number, or physical location) to use the app.</li>
+                <li><strong>App Data Storage:</strong> All data, notes, structures, graphs, and settings you create within MemoryGraph are stored strictly locally on your device. We do not have access to this data.</li>
+                <li><strong>iCloud Synchronization:</strong> If you choose to enable iCloud sync, your data is transferred directly to your personal Apple iCloud storage. This sync process is fully managed by iOS/macOS and secured by Apple. We cannot access, view, or modify the data stored in your iCloud.</li>
+              </ul>
+            </section>
+
+            <section class="policy-section">
+              <h2>3. Telemetry and Analytics</h2>
+              <p>To help us improve the application, we may receive anonymous crash reports and basic usage telemetry provided automatically by Apple (App Store Connect Diagnostics). This data does not contain any personally identifiable information and is only accessed by us in an aggregated, anonymous format to debug application crashes and improve performance.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>4. Third-Party Services</h2>
+              <p>Our app does not integrate any third-party advertising SDKs or tracking scripts. The only third-party systems involved are the standard Apple ecosystem components (App Store, iCloud, TestFlight).</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>5. Children's Privacy</h2>
+              <p>Since we do not collect any personal information, our application is safe for use by everyone, including children. We do not knowingly collect personal data from children under the age of 13.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>6. Changes to This Privacy Policy</h2>
+              <p>We may update our Privacy Policy from time to time. We will notify you of any changes by posting the new Privacy Policy on this page and updating the "Last Updated" date at the top of the policy.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>7. Contact Us</h2>
+              <p>If you have any questions or suggestions about our Privacy Policy, do not hesitate to contact us at the email provided on the <strong>App Support</strong> tab.</p>
+            </section>
+          </div>
+
+          <!-- Vietnamese Content -->
+          <div class="lang-vi-content">
+            <h1>Chính sách Bảo mật</h1>
+            <p class="last-updated">Cập nhật lần cuối: Tháng 5, 2026</p>
+            
+            <section class="policy-section">
+              <h2>1. Giới thiệu</h2>
+              <p>Chào mừng bạn đến với <strong>MemoryGraph</strong>, ứng dụng dành cho macOS và iOS được phát triển bởi <strong>tamhonvotri</strong>. Chúng tôi tôn trọng quyền riêng tư của bạn và cam kết bảo vệ thông tin liên quan đến bạn. Chính sách Bảo mật này mô tả cách chúng tôi xử lý thông tin khi bạn sử dụng ứng dụng của chúng tôi.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>2. Thu thập và Sử dụng Thông tin</h2>
+              <p><strong>MemoryGraph được xây dựng tập trung vào quyền riêng tư tuyệt đối. Chúng tôi không thu thập, lưu trữ, tải lên hoặc chia sẻ bất kỳ thông tin cá nhân nào của bạn.</strong></p>
+              <ul>
+                <li><strong>Dữ liệu cá nhân:</strong> Chúng tôi không yêu cầu bạn đăng ký tài khoản hoặc cung cấp bất kỳ thông tin cá nhân nào (như tên, email, số điện thoại hoặc vị trí địa lý) để sử dụng ứng dụng.</li>
+                <li><strong>Lưu trữ dữ liệu ứng dụng:</strong> Tất cả dữ liệu, ghi chú, biểu đồ, cấu trúc và thiết lập bạn tạo trong MemoryGraph được lưu trữ hoàn toàn cục bộ trên thiết bị của bạn. Chúng tôi không có quyền truy cập vào dữ liệu này.</li>
+                <li><strong>Đồng bộ hóa iCloud:</strong> Nếu bạn chọn bật đồng bộ hóa iCloud, dữ liệu của bạn sẽ được truyền trực tiếp đến bộ lưu trữ iCloud cá nhân của bạn. Quá trình đồng bộ này được quản lý và bảo mật hoàn toàn bởi Apple. Chúng tôi không thể truy cập, xem hoặc chỉnh sửa dữ liệu này.</li>
+              </ul>
+            </section>
+
+            <section class="policy-section">
+              <h2>3. Báo cáo lỗi và Phân tích</h2>
+              <p>Để giúp nâng cao chất lượng ứng dụng, chúng tôi có thể nhận các báo cáo sự cố ẩn danh và dữ liệu hiệu năng cơ bản do Apple cung cấp tự động (thông qua App Store Connect Diagnostics). Dữ liệu này không chứa bất kỳ thông tin nhận dạng cá nhân nào và chúng tôi chỉ tiếp cận ở định dạng ẩn danh, tổng hợp để sửa lỗi sự cố và tối ưu hiệu suất.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>4. Dịch vụ của bên thứ ba</h2>
+              <p>Ứng dụng của chúng tôi không tích hợp bất kỳ SDK quảng cáo hoặc mã theo dõi của bên thứ ba nào. Hệ thống bên thứ ba duy nhất được sử dụng là các dịch vụ tiêu chuẩn của hệ sinh thái Apple (App Store, iCloud, TestFlight).</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>5. Quyền riêng tư của Trẻ em</h2>
+              <p>Vì chúng tôi không thu thập bất kỳ thông tin cá nhân nào, ứng dụng của chúng tôi an toàn cho tất cả mọi người sử dụng, bao gồm cả trẻ em. Chúng tôi không cố ý thu thập dữ liệu cá nhân từ trẻ em dưới 13 tuổi.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>6. Thay đổi Chính sách Bảo mật</h2>
+              <p>Chúng tôi có thể cập nhật Chính sách Bảo mật này theo thời gian. Chúng tôi sẽ thông báo cho bạn về bất kỳ thay đổi nào bằng cách đăng Chính sách Bảo mật mới lên trang này và cập nhật ngày "Cập nhật lần cuối" ở trên cùng.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>7. Liên hệ chúng tôi</h2>
+              <p>Nếu bạn có bất kỳ câu hỏi hoặc đề xuất nào về Chính sách Bảo mật của chúng tôi, xin vui lòng liên hệ với chúng tôi qua email tại mục <strong>Hỗ trợ Ứng dụng</strong>.</p>
+            </section>
+          </div>
+        </article>
+
+        <!-- TERMS & CONDITIONS TAB -->
+        <article id="terms-tab" class="tab-content">
+          <!-- English Content -->
+          <div class="lang-en-content">
+            <h1>Terms & Conditions</h1>
+            <p class="last-updated">Last Updated: May 2026</p>
+
+            <section class="policy-section">
+              <h2>1. Agreement to Terms</h2>
+              <p>By downloading or using <strong>MemoryGraph</strong>, you agree to be bound by these Terms & Conditions. If you do not agree to these terms, do not download, install, or use the application.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>2. License</h2>
+              <p>We grant you a personal, non-exclusive, non-transferable, revocable license to use the app on devices owned or controlled by you in accordance with the Apple App Store Terms of Service.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>3. User Responsibilities</h2>
+              <p>You are solely responsible for the content you create and store within MemoryGraph. Because all data is stored locally and on your iCloud, we cannot recover lost data or help you retrieve your information if you lose access to your device or delete the app. We recommend maintaining regular backups of your Apple devices.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>4. Intellectual Property</h2>
+              <p>The application, including its source code, design, icons, and branding elements, is the intellectual property of <strong>tamhonvotri</strong>. You may not reverse engineer, modify, decompile, or distribute the application without our express written permission.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>5. Limitation of Liability</h2>
+              <p>To the maximum extent permitted by law, MemoryGraph is provided "as is" and "as available" without any warranties, express or implied. We shall not be liable for any indirect, incidental, special, consequential, or punitive damages, including loss of data or business interruption, arising out of your use of the app.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>6. Governing Law</h2>
+              <p>These terms shall be governed by and construed in accordance with the laws of Vietnam, without regard to its conflict of law provisions.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>7. Changes to Terms</h2>
+              <p>We reserve the right to modify these terms at any time. Your continued use of the app following any changes constitutes your acceptance of the new Terms & Conditions.</p>
+            </section>
+          </div>
+
+          <!-- Vietnamese Content -->
+          <div class="lang-vi-content">
+            <h1>Điều khoản Sử dụng</h1>
+            <p class="last-updated">Cập nhật lần cuối: Tháng 5, 2026</p>
+
+            <section class="policy-section">
+              <h2>1. Đồng ý với các Điều khoản</h2>
+              <p>Bằng việc tải xuống hoặc sử dụng <strong>MemoryGraph</strong>, bạn đồng ý tuân thủ các Điều khoản Sử dụng này. Nếu bạn không đồng ý với các điều khoản này, vui lòng không tải xuống, cài đặt hoặc sử dụng ứng dụng.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>2. Cấp phép Sử dụng</h2>
+              <p>Chúng tôi cấp cho bạn quyền sử dụng cá nhân, không độc quyền, không chuyển nhượng và có thể hủy bỏ để sử dụng ứng dụng trên các thiết bị do bạn sở hữu hoặc kiểm soát theo Điều khoản dịch vụ của Apple App Store.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>3. Trách nhiệm của Người dùng</h2>
+              <p>Bạn tự chịu trách nhiệm hoàn toàn đối với nội dung bạn tạo ra và lưu trữ trong MemoryGraph. Vì tất cả dữ liệu được lưu trữ cục bộ và trên iCloud cá nhân của bạn, chúng tôi không thể khôi phục dữ liệu bị mất hoặc giúp bạn lấy lại thông tin nếu bạn mất quyền truy cập thiết bị hoặc xóa ứng dụng. Chúng tôi khuyên bạn nên sao lưu thiết bị Apple của mình thường xuyên.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>4. Sở hữu Trí tuệ</h2>
+              <p>Ứng dụng này, bao gồm cả mã nguồn, giao diện thiết kế, biểu tượng và các yếu tố thương hiệu, là tài sản trí tuệ của <strong>tamhonvotri</strong>. Bạn không được đảo ngược thiết kế (reverse engineer), chỉnh sửa, biên dịch ngược (decompile) hoặc phân phối lại ứng dụng nếu không có sự đồng ý bằng văn bản của chúng tôi.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>5. Giới hạn Trách nhiệm</h2>
+              <p>Trong phạm vi tối đa do pháp luật cho phép, MemoryGraph được cung cấp dưới dạng "nguyên trạng" (as is) và "sẵn có" (as available) mà không có bất kỳ sự đảm bảo nào. Chúng tôi không chịu trách nhiệm cho bất kỳ thiệt hại gián tiếp, ngẫu nhiên, đặc biệt, mang tính hệ quả nào, bao gồm cả việc mất dữ liệu hoặc gián đoạn hoạt động, phát sinh từ việc bạn sử dụng ứng dụng.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>6. Luật áp dụng</h2>
+              <p>Các điều khoản này sẽ được điều chỉnh và giải thích theo luật pháp của Việt Nam, không tính đến các điều khoản xung đột luật.</p>
+            </section>
+
+            <section class="policy-section">
+              <h2>7. Thay đổi Điều khoản</h2>
+              <p>Chúng tôi có quyền sửa đổi các điều khoản này bất cứ lúc nào. Việc bạn tiếp tục sử dụng ứng dụng sau khi có thay đổi đồng nghĩa với việc bạn đồng ý với các Điều khoản Sử dụng mới.</p>
+            </section>
+          </div>
+        </article>
+
+        <!-- SUPPORT TAB -->
+        <article id="support-tab" class="tab-content">
+          <!-- English Content -->
+          <div class="lang-en-content">
+            <h1>Customer Support</h1>
+            <p class="subtitle">How can we help you with MemoryGraph?</p>
+            
+            <div class="support-grid">
+              <div class="support-card">
+                <h3>Technical Support</h3>
+                <p>Experiencing crashes, sync issues, or bugs? We are here to help you solve them.</p>
+                <a href="mailto:support@tamhonvotri.com?subject=MemoryGraph%20Support" class="btn btn-primary">Email Support</a>
+              </div>
+              
+              <div class="support-card">
+                <h3>Feature Requests</h3>
+                <p>Have an idea to make MemoryGraph better? Share it with us!</p>
+                <a href="mailto:feedback@tamhonvotri.com?subject=MemoryGraph%20Feedback" class="btn btn-secondary">Submit Feedback</a>
+              </div>
+            </div>
+
+            <section class="faq-section">
+              <h2>Frequently Asked Questions</h2>
+              <div class="faq-item">
+                <h4>Where is my data stored?</h4>
+                <p>All your data is stored securely on your local device. If iCloud sync is enabled, it is also backed up directly to your personal Apple iCloud. We never transmit or store your files on any external servers.</p>
+              </div>
+              <div class="faq-item">
+                <h4>How can I backup my data?</h4>
+                <p>MemoryGraph automatically coordinates with Apple's iCloud Drive. Standard iOS/macOS system backups also include application local container folders.</p>
+              </div>
+              <div class="faq-item">
+                <h4>How do I delete my data?</h4>
+                <p>You can delete data directly from within the app settings or by deleting the app from your device, which automatically removes its local container directory.</p>
+              </div>
+            </section>
+          </div>
+
+          <!-- Vietnamese Content -->
+          <div class="lang-vi-content">
+            <h1>Hỗ trợ Khách hàng</h1>
+            <p class="subtitle">Chúng tôi có thể giúp gì cho bạn với MemoryGraph?</p>
+            
+            <div class="support-grid">
+              <div class="support-card">
+                <h3>Hỗ trợ kỹ thuật</h3>
+                <p>Gặp sự cố treo ứng dụng, đồng bộ hóa hoặc lỗi? Chúng tôi sẽ giúp bạn giải quyết chúng.</p>
+                <a href="mailto:support@tamhonvotri.com?subject=MemoryGraph%20Support" class="btn btn-primary">Gửi Email Hỗ trợ</a>
+              </div>
+              
+              <div class="support-card">
+                <h3>Yêu cầu tính năng</h3>
+                <p>Bạn có ý tưởng để làm cho MemoryGraph tốt hơn? Hãy chia sẻ với chúng tôi!</p>
+                <a href="mailto:feedback@tamhonvotri.com?subject=MemoryGraph%20Feedback" class="btn btn-secondary">Gửi Đóng góp Ý kiến</a>
+              </div>
+            </div>
+
+            <section class="faq-section">
+              <h2>Câu hỏi thường gặp</h2>
+              <div class="faq-item">
+                <h4>Dữ liệu của tôi được lưu trữ ở đâu?</h4>
+                <p>Tất cả dữ liệu của bạn được lưu trữ an toàn trên chính thiết bị của bạn. Nếu bạn bật đồng bộ iCloud, dữ liệu cũng sẽ được sao lưu trực tiếp trên tài khoản iCloud cá nhân của bạn. Chúng tôi không bao giờ truyền hoặc lưu trữ các tệp tin này trên bất kỳ máy chủ bên ngoài nào khác.</p>
+              </div>
+              <div class="faq-item">
+                <h4>Làm cách nào để sao lưu dữ liệu?</h4>
+                <p>MemoryGraph tự động phối hợp với iCloud Drive của Apple. Các bản sao lưu hệ thống iOS/macOS thông thường cũng tự động bao gồm thư mục lưu trữ cục bộ của ứng dụng.</p>
+              </div>
+              <div class="faq-item">
+                <h4>Làm cách nào để xóa dữ liệu?</h4>
+                <p>Bạn có thể xóa dữ liệu trực tiếp trong phần cài đặt của ứng dụng hoặc bằng cách gỡ cài đặt ứng dụng khỏi thiết bị. Việc gỡ cài đặt sẽ tự động xóa sạch thư mục lưu trữ cục bộ của app.</p>
+              </div>
+            </section>
+          </div>
+        </article>
+      </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="app-footer">
+      <p>&copy; <span id="current-year">2026</span> tamhonvotri. All rights reserved. macOS & iOS are trademarks of Apple Inc.</p>
+    </footer>
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>
